@@ -1,0 +1,17 @@
+[package]
+name = "McModSearch"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+zip = "6.0.0"
+serde = { version = "1.0.228", features = ["derive"] }
+toml = "0.9.8"
+reqwest = "0.12.24"
+urlencoding = "2.1.3"
+tokio = { version = "1.48.0", features = ["full"] }
+scraper = "0.24.0"
+sha2 = "0.10.9"
+walkdir = "2.5.0"
+serde_json = "1.0.145"
+anyhow = "1.0.100"
